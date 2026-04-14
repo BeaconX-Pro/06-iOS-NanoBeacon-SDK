@@ -22,7 +22,7 @@
 #import "MKHudManager.h"
 #import "MKCustomUIAdopter.h"
 #import "MKTableSectionLineHeader.h"
-#import "MKAlertController.h"
+#import "MKAlertView.h"
 
 #import "MKNNBScanFilterView.h"
 #import "MKNNBScanSearchButton.h"
@@ -191,7 +191,7 @@ mk_nnb_centralManagerScanDelegate>
     [self.dataList removeAllObjects];
     [self.tableView reloadData];
     //刷新顶部设备数量
-    [self.titleLabel setText:[NSString stringWithFormat:@"DEVICE(%@)",[NSString stringWithFormat:@"%ld",(long)self.dataList.count]]];
+    self.defaultTitle = [NSString stringWithFormat:@"DEVICE(%@)",[NSString stringWithFormat:@"%ld",(long)self.dataList.count]];
     [self.refreshIcon.layer addAnimation:[MKCustomUIAdopter refreshAnimation:2.f] forKey:@"mk_refreshAnimationKey"];
     [[MKNNBCentralManager shared] startScan];
 }
@@ -200,13 +200,12 @@ mk_nnb_centralManagerScanDelegate>
 - (void)showCentralStatus{
     if ([MKNNBCentralManager shared].centralStatus != mk_nnb_centralManagerStatusEnable) {
         NSString *msg = @"The current system of bluetooth is not available!";
-        MKAlertController *alertController = [MKAlertController alertControllerWithTitle:@"Dismiss"
-                                                                                 message:msg
-                                                                          preferredStyle:UIAlertControllerStyleAlert];
-        UIAlertAction *moreAction = [UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:nil];
-        [alertController addAction:moreAction];
-        
-        [self presentViewController:alertController animated:YES completion:nil];
+        MKAlertViewAction *cancelAction = [[MKAlertViewAction alloc] initWithTitle:@"OK" handler:^{
+            
+        }];
+        MKAlertView *alertView = [[MKAlertView alloc] init];
+        [alertView addAction:cancelAction];
+        [alertView showAlertWithTitle:@"Dismiss" message:msg notificationName:@""];
         return;
     }
     [self refreshButtonPressed];
@@ -239,7 +238,7 @@ mk_nnb_centralManagerScanDelegate>
             timeInterval = currentInterval;
             if (self.isNeedRefresh) {
                 [self.tableView reloadData];
-                [self.titleLabel setText:[NSString stringWithFormat:@"DEVICE(%@)",[NSString stringWithFormat:@"%ld",(long)self.dataList.count]]];
+                self.defaultTitle = [NSString stringWithFormat:@"DEVICE(%@)",[NSString stringWithFormat:@"%ld",(long)self.dataList.count]];
                 self.isNeedRefresh = NO;
             }
         }
@@ -336,14 +335,14 @@ mk_nnb_centralManagerScanDelegate>
 - (void)loadSubViews {
     [self.view setBackgroundColor:RGBCOLOR(237, 243, 250)];
     [self.rightButton setImage:LOADICON(@"MKNanoBeacon", @"MKNNBScanViewController", @"nnb_scanRightAboutIcon.png") forState:UIControlStateNormal];
-    self.titleLabel.text = @"DEVICE(0)";
+    self.defaultTitle = @"DEVICE(0)";
     UIView *topView = [[UIView alloc] init];
     topView.backgroundColor = RGBCOLOR(237, 243, 250);
     [self.view addSubview:topView];
     [topView mas_makeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);
         make.right.mas_equalTo(0);
-        make.top.mas_equalTo(self.view.mas_safeAreaLayoutGuideTop);
+        make.top.equalTo(self.view).offset(kTopBarHeight);
         make.height.mas_equalTo(searchButtonHeight + 2 * 15.f);
     }];
     [self.refreshButton addSubview:self.refreshIcon];
@@ -373,7 +372,7 @@ mk_nnb_centralManagerScanDelegate>
         make.left.mas_equalTo(10.f);
         make.right.mas_equalTo(-10.f);
         make.top.mas_equalTo(topView.mas_bottom);
-        make.bottom.mas_equalTo(self.view.mas_safeAreaLayoutGuideBottom).mas_offset(-5.f);
+        make.bottom.equalTo(self.view).offset(-(kSafeAreaHeight + 5.f));
     }];
 }
 
