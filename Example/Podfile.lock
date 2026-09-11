@@ -4,91 +4,85 @@ PODS:
   - Masonry (1.1.0)
   - MJRefresh (3.7.9)
   - MKBaseBleModule (1.1.4)
-  - MKBaseModuleLibrary (2.2.6):
+  - MKBaseModuleLibrary (2.2.8):
     - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Base (= 2.2.6)
-    - MKBaseModuleLibrary/Category (= 2.2.6)
-    - MKBaseModuleLibrary/Defines (= 2.2.6)
-    - MKBaseModuleLibrary/Tools (= 2.2.6)
+    - MKBaseModuleLibrary/Base (= 2.2.8)
+    - MKBaseModuleLibrary/Category (= 2.2.8)
+    - MKBaseModuleLibrary/Defines (= 2.2.8)
+    - MKBaseModuleLibrary/Tools (= 2.2.8)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base (2.2.6):
+  - MKBaseModuleLibrary/Base (2.2.8):
     - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Base/Controller (= 2.2.6)
-    - MKBaseModuleLibrary/Base/MKBaseCell (= 2.2.6)
-    - MKBaseModuleLibrary/Base/NavigationController (= 2.2.6)
-    - MKBaseModuleLibrary/Base/View (= 2.2.6)
+    - MKBaseModuleLibrary/Base/Controller (= 2.2.8)
+    - MKBaseModuleLibrary/Base/MKBaseCell (= 2.2.8)
+    - MKBaseModuleLibrary/Base/NavigationController (= 2.2.8)
+    - MKBaseModuleLibrary/Base/View (= 2.2.8)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/Controller (2.2.6):
+  - MKBaseModuleLibrary/Base/Controller (2.2.8):
     - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Base/View/NavigationBar
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/MKBaseCell (2.2.6):
-    - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Category
-    - MKBaseModuleLibrary/Defines
-    - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/NavigationController (2.2.6):
+  - MKBaseModuleLibrary/Base/MKBaseCell (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/View (2.2.6):
-    - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Base/View/CollectionView (= 2.2.6)
-    - MKBaseModuleLibrary/Base/View/TableView (= 2.2.6)
-    - MKBaseModuleLibrary/Category
-    - MKBaseModuleLibrary/Defines
-    - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/View/CollectionView (2.2.6):
+  - MKBaseModuleLibrary/Base/NavigationController (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/View/TableView (2.2.6):
+  - MKBaseModuleLibrary/Base/View (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Base/View/CollectionView (= 2.2.8)
+    - MKBaseModuleLibrary/Base/View/NavigationBar (= 2.2.8)
+    - MKBaseModuleLibrary/Base/View/TableView (= 2.2.8)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/View/CollectionView (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Category (2.2.6):
+  - MKBaseModuleLibrary/Base/View/NavigationBar (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/View/TableView (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Category (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
     - MKBaseModuleLibrary/Tools/MKClassInfo
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Defines (2.2.6):
+  - MKBaseModuleLibrary/Defines (2.2.8):
     - Masonry (~> 1.1)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Tools (2.2.6):
+  - MKBaseModuleLibrary/Tools (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
-    - MKBaseModuleLibrary/Tools/MKClassInfo (= 2.2.6)
-    - MKBaseModuleLibrary/Tools/MKExcelManager (= 2.2.6)
+    - MKBaseModuleLibrary/Tools/MKClassInfo (= 2.2.8)
+    - MKBaseModuleLibrary/Tools/MKExcelManager (= 2.2.8)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Tools/MKClassInfo (2.2.6):
+  - MKBaseModuleLibrary/Tools/MKClassInfo (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Tools/MKExcelManager (2.2.6):
+  - MKBaseModuleLibrary/Tools/MKExcelManager (2.2.8):
     - libxlsxwriter (~> 1.1.7)
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
     - SSZipArchive (~> 2.4.0)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
   - MKBeaconXCustomUI (1.0.10):
     - MKBaseModuleLibrary
     - MKBeaconXCustomUI/Defines (= 1.0.10)
@@ -670,7 +664,6 @@ PODS:
   - MLInputDodger (1.5.2)
   - SSZipArchive (2.4.3)
   - Toast (4.1.1)
-  - WRNavigationBar (1.4.0)
 
 DEPENDENCIES:
   - MKNanoBeacon (from `../`)
@@ -688,7 +681,6 @@ SPEC REPOS:
     - MLInputDodger
     - SSZipArchive
     - Toast
-    - WRNavigationBar
 
 EXTERNAL SOURCES:
   MKNanoBeacon:
@@ -700,15 +692,14 @@ SPEC CHECKSUMS:
   Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
   MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
   MKBaseBleModule: 15aa067c4e408a473e025b1a768ebce00a7e5949
-  MKBaseModuleLibrary: 42c50100661a5b394e396fbffb402350786dbc55
+  MKBaseModuleLibrary: b57331db53cebd9c822ce5881ee84429088dc995
   MKBeaconXCustomUI: 23e048b00d8caa8b3599bbb70bbe933804c4d361
   MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
-  MKNanoBeacon: 4dc20bae17eb018dd010dfc0cac4f89116632cd6
+  MKNanoBeacon: 0149119b00d3b6879c0582a9d7ecb272bd1d0d30
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
   Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e
-  WRNavigationBar: 10bfdf96addf14d640d07c2ef08a029c18d8af10
 
-PODFILE CHECKSUM: 8f8da3e2c4a546980148c1330c81744bd8237922
+PODFILE CHECKSUM: cf3e888d132078874e9e0d355918e065814e351e
 
 COCOAPODS: 1.16.2
