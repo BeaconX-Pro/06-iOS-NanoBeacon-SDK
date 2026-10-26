@@ -1,0 +1,1 @@
+../SDK/MKNNBAdopter.h
