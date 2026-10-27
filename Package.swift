@@ -30,7 +30,6 @@ let package = Package(
             path: "MKNanoBeacon",
             sources: ["Classes"],
             resources: [.process("Assets")],
-            publicHeadersPath: "Classes/PublicHeaders",
             cSettings: [
                 .headerSearchPath("Classes/SDK"),
                 .headerSearchPath("Classes/Target"),
