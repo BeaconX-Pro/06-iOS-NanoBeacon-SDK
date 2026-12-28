@@ -54,6 +54,31 @@ Then import the SDK header:
 #import <MKNanoBeacon/MKNNBCentralManager.h>
 ```
 
+### SDK only
+
+If you only need the BLE communication SDK and do not want the built-in UI pages and assets, depend on the `MKNanoBeaconSDK` product instead. It contains only the SDK sources (Bluetooth central manager, base beacon and data parsing), without `MKBaseModuleLibrary`, `MKCustomUIModule` or `MKBeaconXCustomUI`.
+
+```swift
+.package(url: "https://github.com/BeaconX-Pro/06-iOS-NanoBeacon-SDK.git", from: "0.0.1")
+```
+
+Then declare the SDK-only product as a dependency of your target:
+
+```swift
+.target(
+    name: "YourApp",
+    dependencies: [
+        .product(name: "MKNanoBeaconSDK", package: "MKNanoBeacon")
+    ]
+)
+```
+
+And import the SDK header:
+
+```objc
+#import <MKNanoBeaconSDK/MKNNBCentralManager.h>
+```
+
 ## Start Developing
 
 ### Get sharedInstance of Manager

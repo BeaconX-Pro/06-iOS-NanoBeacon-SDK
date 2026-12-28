@@ -10,6 +10,10 @@ let package = Package(
         .library(
             name: "MKNanoBeacon",
             targets: ["MKNanoBeacon"]
+        ),
+        .library(
+            name: "MKNanoBeaconSDK",
+            targets: ["MKNanoBeaconSDK"]
         )
     ],
     dependencies: [
@@ -22,13 +26,14 @@ let package = Package(
         .target(
             name: "MKNanoBeacon",
             dependencies: [
+                "MKNanoBeaconSDK",
                 "MKBaseBleModule",
                 "MKBaseModuleLibrary",
                 "MKCustomUIModule",
                 "MKBeaconXCustomUI",
             ],
             path: "MKNanoBeacon",
-            sources: ["Classes"],
+            sources: ["Classes/Functions", "Classes/Target"],
             resources: [.process("Assets")],
             cSettings: [
                 .headerSearchPath("Classes/SDK"),
@@ -38,6 +43,22 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/ScanPage/Controller"),
                 .headerSearchPath("Classes/Functions/ScanPage/Model"),
                 .headerSearchPath("Classes/Functions/ScanPage/View"),
+            ],
+            linkerSettings: [
+                .linkedFramework("UIKit"),
+                .linkedFramework("CoreBluetooth"),
+            ]
+        ),
+        .target(
+            name: "MKNanoBeaconSDK",
+            dependencies: [
+                "MKBaseBleModule"
+            ],
+            path: "MKNanoBeacon",
+            sources: ["Classes/SDK"],
+            publicHeadersPath: "Classes/SDK",
+            cSettings: [
+                .headerSearchPath("Classes/SDK"),
             ],
             linkerSettings: [
                 .linkedFramework("UIKit"),
